@@ -26,7 +26,10 @@ This is the default theme used by the library.
 ![monochrome](http://s27.postimg.org/f6vr2pmf7/monochrome.gif)
 
 # Custom Themes
-Custom theme example:
+
+In order to use a custom theme, simply call `setTheme`, passing it an object with all the colour properties, exactly as they are defined in file [themes.js](https://github.com/vitaly-t/pg-monitor/blob/master/lib/themes.js)
+
+Example:
 ```javascript
 var color = require("cli-color");
 
@@ -44,5 +47,3 @@ var myTheme = {
 
 monitor.setTheme(myTheme);
 ```
-
-For property explanation see file [themes.js](https://github.com/vitaly-t/pg-monitor/blob/master/lib/themes.js)

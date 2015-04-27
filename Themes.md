@@ -1,26 +1,5 @@
 You can select either one of the [predefined themes](#predefined-themes) or your own [custom theme](#custom-theme).
 
-Custom theme example:
-```javascript
-var color = require("cli-color");
-
-var myTheme = {
-    time: color.bgWhite.black,
-    value: color.white,
-    cn: color.yellow,
-    tx: color.cyan,
-    paramTitle: color.magenta,
-    errorTitle: color.redBright,
-    query: color.whiteBright,
-    special: color.green,
-    error: color.red
-},
-
-monitor.setTheme(myTheme);
-```
-
-For property explanation see file [themes.js](https://github.com/vitaly-t/pg-monitor/blob/master/lib/themes.js)
-
 # Predefined Themes
 
 Below is the list of all predefined themes, which can be selected by their name.
@@ -45,3 +24,25 @@ This is the default theme set by the library.
 
 ## monochrome
 ![monochrome](http://s27.postimg.org/f6vr2pmf7/monochrome.gif)
+
+# Custom Themes
+Custom theme example:
+```javascript
+var color = require("cli-color");
+
+var myTheme = {
+    time: color.bgWhite.black,
+    value: color.white,
+    cn: color.yellow,
+    tx: color.cyan,
+    paramTitle: color.magenta,
+    errorTitle: color.redBright,
+    query: color.whiteBright,
+    special: color.green,
+    error: color.red
+},
+
+monitor.setTheme(myTheme);
+```
+
+For property explanation see file [themes.js](https://github.com/vitaly-t/pg-monitor/blob/master/lib/themes.js)

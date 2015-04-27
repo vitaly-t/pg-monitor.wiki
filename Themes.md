@@ -31,7 +31,7 @@ In order to use a custom theme, simply call `setTheme`, passing it an object wit
 
 Example:
 ```javascript
-var color = require("cli-color");
+var color = require("cli-color"); // must use this colour library;
 
 var myTheme = {
     time: color.bgWhite.black,
@@ -47,3 +47,5 @@ var myTheme = {
 
 monitor.setTheme(myTheme); // selecting your own theme;
 ```
+
+**NOTE:** Library `cli-color` was all alternatives as the only one with easy support for bright colours.

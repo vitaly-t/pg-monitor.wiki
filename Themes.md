@@ -2,8 +2,21 @@ You select either one of the [predefined themes](#predefined-themes) or your own
 
 Example of selecting a custom theme:
 ```javascript
+var color = require("cli-color");
 
+var myTheme = {
+    time: color.bgWhite.black,
+    value: color.white,
+    cn: color.yellow,
+    tx: color.cyan,
+    paramTitle: color.magenta,
+    errorTitle: color.redBright,
+    query: color.whiteBright,
+    special: color.green,
+    error: color.red
+},
 
+monitor.setTheme(myTheme);
 ```
 
 # Predefined Themes

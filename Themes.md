@@ -1,7 +1,8 @@
-Select any of the predefines themes by calling:
+You can select any of the predefines themes by calling `setTheme`, passing it the theme name.
 
+Example:
 ```javascript
-monitor.setTheme(themeName);
+monitor.setTheme('matrix');
 ```
 
 # Predefined Themes

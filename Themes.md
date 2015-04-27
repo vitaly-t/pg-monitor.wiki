@@ -10,7 +10,7 @@ monitor.setTheme('bright');
 ```
 
 ## dimmed
-This is the default theme set by the library.
+This is the default theme used by the library.
 ![dimmed](http://s17.postimg.org/acxy18zwf/dimmed.gif)
 
 ## bright

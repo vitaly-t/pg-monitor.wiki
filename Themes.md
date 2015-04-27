@@ -7,7 +7,7 @@ monitor.setTheme('matrix');
 
 # Predefined Themes
 
-Below is the list of currently available predefined themes.
+Below is the list of all predefined themes.
 
 ## dimmed
 This is the default theme set by the library.

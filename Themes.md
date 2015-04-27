@@ -1,4 +1,4 @@
-You can select any of the predefines themes by calling `setTheme`, passing it the theme name.
+You can select any of the predefines themes by calling `setTheme` with the theme name.
 
 Example:
 ```javascript

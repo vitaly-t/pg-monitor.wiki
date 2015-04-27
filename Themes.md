@@ -1,3 +1,5 @@
+You select either one of the predefined themes or your own custom theme.
+
 You can select any of the predefines themes by calling `setTheme` with the theme name.
 
 Example:
@@ -7,7 +9,12 @@ monitor.setTheme('matrix');
 
 # Predefined Themes
 
-Below is the list of all predefined themes.
+Below is the list of all predefined themes, which can be selected by their name.
+
+Example:
+```javascript
+monitor.setTheme('matrix');
+```
 
 ## dimmed
 This is the default theme set by the library.

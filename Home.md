@@ -1,2 +1,2 @@
-[Color Themes](Themes).
+[Color Themes](Color-Themes).
 

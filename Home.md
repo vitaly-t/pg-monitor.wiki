@@ -1,2 +1,2 @@
-Predefined list of themes.
+[Predefined list of themes](Themes).
 

@@ -6,7 +6,7 @@ Below is the list of all predefined themes, which can be selected by their name.
 
 Example:
 ```javascript
-monitor.setTheme('matrix');
+monitor.setTheme('bright');
 ```
 
 ## dimmed

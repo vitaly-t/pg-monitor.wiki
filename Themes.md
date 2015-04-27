@@ -19,6 +19,8 @@ var myTheme = {
 monitor.setTheme(myTheme);
 ```
 
+For property explanation see file [themes.js](https://github.com/vitaly-t/pg-monitor/blob/master/lib/themes.js)
+
 # Predefined Themes
 
 Below is the list of all predefined themes, which can be selected by their name.

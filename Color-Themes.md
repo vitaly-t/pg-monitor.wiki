@@ -9,6 +9,8 @@ Example:
 monitor.setTheme('bright');
 ```
 
+**NOTE:** Images below look much better, if you click on them.
+
 ## dimmed
 This is the default theme used by the library.
 [![dimmed](http://s17.postimg.org/acxy18zwf/dimmed.gif)](http://s17.postimg.org/acxy18zwf/dimmed.gif)

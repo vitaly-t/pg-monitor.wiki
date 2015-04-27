@@ -1,6 +1,6 @@
 You can select either one of the [predefined themes](#predefined-themes) or your own [custom theme](#custom-theme).
 
-Example of selecting a custom theme:
+Custom theme example:
 ```javascript
 var color = require("cli-color");
 

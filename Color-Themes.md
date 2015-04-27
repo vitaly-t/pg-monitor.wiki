@@ -14,16 +14,16 @@ This is the default theme used by the library.
 [![dimmed](http://s17.postimg.org/acxy18zwf/dimmed.gif)](http://s17.postimg.org/acxy18zwf/dimmed.gif)
 
 ## bright
-![bright](http://s13.postimg.org/lz03fc5tz/bright.gif)
+[![bright](http://s13.postimg.org/lz03fc5tz/bright.gif)](http://s13.postimg.org/lz03fc5tz/bright.gif)
 
 ## minimalist
-![minimalist](http://s1.postimg.org/8hi0tin5r/minimalist.gif)
+[![minimalist](http://s1.postimg.org/8hi0tin5r/minimalist.gif)](http://s1.postimg.org/8hi0tin5r/minimalist.gif)
 
 ## matrix
-![matrix](http://s2.postimg.org/4hgqhkzih/matrix.gif)
+[![matrix](http://s2.postimg.org/4hgqhkzih/matrix.gif)](http://s2.postimg.org/4hgqhkzih/matrix.gif)
 
 ## monochrome
-![monochrome](http://s27.postimg.org/f6vr2pmf7/monochrome.gif)
+[![monochrome](http://s27.postimg.org/f6vr2pmf7/monochrome.gif)](http://s27.postimg.org/f6vr2pmf7/monochrome.gif)
 
 # Custom Themes
 

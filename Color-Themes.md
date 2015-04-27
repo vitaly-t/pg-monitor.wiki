@@ -1,4 +1,4 @@
-You can select either one of the [predefined themes](#predefined-themes) or your own [custom theme](#custom-themes).
+You can select either one of the [predefined themes](#predefined-themes) or your own [custom one](#custom-themes).
 
 # Predefined Themes
 

@@ -48,5 +48,4 @@ var myTheme = {
 monitor.setTheme(myTheme); // selecting your own theme;
 ```
 
-**NOTE**
-Library `cli-color` was chosen from all the alternatives as the only one with support for bright colours.
+**NOTE:** Library `cli-color` was chosen from all the alternatives as the only one with support for bright colours.

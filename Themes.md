@@ -45,5 +45,5 @@ var myTheme = {
     error: color.red
 },
 
-monitor.setTheme(myTheme);
+monitor.setTheme(myTheme); // selecting your own theme;
 ```

@@ -1,10 +1,9 @@
-You select either one of the predefined themes or your own custom theme.
+You select either one of the [predefined themes](#predefined-themes) or your own [custom theme](#custom-theme).
 
-You can select any of the predefines themes by calling `setTheme` with the theme name.
-
-Example:
+Example of selecting a custom theme:
 ```javascript
-monitor.setTheme('matrix');
+
+
 ```
 
 # Predefined Themes

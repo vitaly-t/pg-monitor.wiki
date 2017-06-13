@@ -32,10 +32,10 @@ This is the default theme used by the library.
 In order to use a custom theme, simply call `setTheme`, passing it an object with all the color properties, exactly as they are defined in file [themes.js](https://github.com/vitaly-t/pg-monitor/blob/master/lib/themes.js)
 
 Example:
-```javascript
-var color = require("cli-color"); // must use this color library;
+```js
+const color = require('cli-color'); // must use this color library;
 
-var myTheme = {
+const myTheme = {
     time: color.bgWhite.black,
     value: color.white,
     cn: color.yellow,

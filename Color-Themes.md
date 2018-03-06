@@ -34,7 +34,9 @@ This is the default theme used by the library.
 
 In order to use a custom theme, simply call `setTheme`, passing it an object with all the color properties, exactly as they are defined in file [themes.js](https://github.com/vitaly-t/pg-monitor/blob/master/lib/themes.js)
 
-Example:
+<details>
+<summary><b>Example</b></summary>
+
 ```js
 const color = require('cli-color'); // must use this color library;
 
@@ -48,9 +50,10 @@ const myTheme = {
     query: color.whiteBright,
     special: color.green,
     error: color.red
-},
+};
 
 monitor.setTheme(myTheme); // selecting your own theme;
 ```
+</details><br/>
 
 **P.S.** Library [cli-color](https://github.com/medikoo/cli-color) was chosen from all the alternatives as the only one with support for bright colors.

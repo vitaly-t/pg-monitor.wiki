@@ -5,7 +5,7 @@ You can select either one of the [predefined themes](#predefined-themes) or crea
 Below is the list of all predefined themes, which can be selected by their name.
 
 Example:
-```javascript
+```js
 monitor.setTheme('bright');
 ```
 

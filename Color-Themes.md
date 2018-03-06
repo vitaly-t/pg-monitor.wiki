@@ -27,6 +27,9 @@ This is the default theme used by the library.
 ## monochrome
 [![monochrome](http://s27.postimg.org/f6vr2pmf7/monochrome.gif)](http://s27.postimg.org/f6vr2pmf7/monochrome.gif)
 
+## monochromeInvert
+[![monochromeInvert](https://s9.postimg.org/sjtiuikan/Screen_Shot_2018-03-06_at_02.36.43.png)](https://s9.postimg.org/sjtiuikan/Screen_Shot_2018-03-06_at_02.36.43.png)
+
 # Custom Themes
 
 In order to use a custom theme, simply call `setTheme`, passing it an object with all the color properties, exactly as they are defined in file [themes.js](https://github.com/vitaly-t/pg-monitor/blob/master/lib/themes.js)

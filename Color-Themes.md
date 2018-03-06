@@ -27,7 +27,7 @@ This is the default theme used by the library.
 ## monochrome
 [![monochrome](http://s27.postimg.org/f6vr2pmf7/monochrome.gif)](http://s27.postimg.org/f6vr2pmf7/monochrome.gif)
 
-## monochromeInvert
+## invertedMonochrome
 [![monochromeInvert](https://s9.postimg.org/sjtiuikan/Screen_Shot_2018-03-06_at_02.36.43.png)](https://s9.postimg.org/sjtiuikan/Screen_Shot_2018-03-06_at_02.36.43.png)
 
 # Custom Themes

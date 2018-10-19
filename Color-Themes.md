@@ -13,22 +13,22 @@ monitor.setTheme('bright');
 
 ## dimmed
 This is the default theme used by the library.
-[![dimmed](http://s17.postimg.org/acxy18zwf/dimmed.gif)](http://s17.postimg.org/acxy18zwf/dimmed.gif)
+[![dimmed](https://raw.githubusercontent.com/vitaly-t/pg-monitor/master/.github/images/dimmed.png)](https://raw.githubusercontent.com/vitaly-t/pg-monitor/master/.github/images/matrix.png)
 
 ## bright
-[![bright](http://s13.postimg.org/lz03fc5tz/bright.gif)](http://s13.postimg.org/lz03fc5tz/bright.gif)
+[![bright](https://raw.githubusercontent.com/vitaly-t/pg-monitor/master/.github/images/bright.png)](https://raw.githubusercontent.com/vitaly-t/pg-monitor/master/.github/images/bright.png)
 
 ## minimalist
-[![minimalist](http://s1.postimg.org/8hi0tin5r/minimalist.gif)](http://s1.postimg.org/8hi0tin5r/minimalist.gif)
+[![minimalist](https://raw.githubusercontent.com/vitaly-t/pg-monitor/master/.github/images/minimalist.png)](https://raw.githubusercontent.com/vitaly-t/pg-monitor/master/.github/images/minimalist.png)
 
 ## matrix
-[![matrix](http://s2.postimg.org/4hgqhkzih/matrix.gif)](http://s2.postimg.org/4hgqhkzih/matrix.gif)
+[![matrix](https://raw.githubusercontent.com/vitaly-t/pg-monitor/master/.github/images/matrix.png)](https://raw.githubusercontent.com/vitaly-t/pg-monitor/master/.github/images/matrix.png)
 
 ## monochrome
-[![monochrome](http://s27.postimg.org/f6vr2pmf7/monochrome.gif)](http://s27.postimg.org/f6vr2pmf7/monochrome.gif)
+[![monochrome](https://raw.githubusercontent.com/vitaly-t/pg-monitor/master/.github/images/monochrome.png)](https://raw.githubusercontent.com/vitaly-t/pg-monitor/master/.github/images/monochrome.png)
 
 ## invertedMonochrome
-[![monochromeInvert](https://s9.postimg.org/sjtiuikan/Screen_Shot_2018-03-06_at_02.36.43.png)](https://s9.postimg.org/sjtiuikan/Screen_Shot_2018-03-06_at_02.36.43.png)
+[![monochromeInvert](https://raw.githubusercontent.com/vitaly-t/pg-monitor/master/.github/images/invertedMonochrome.png)](https://raw.githubusercontent.com/vitaly-t/pg-monitor/master/.github/images/invertedMonochrome.png)
 
 # Custom Themes
 

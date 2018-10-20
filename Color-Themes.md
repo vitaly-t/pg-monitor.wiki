@@ -30,6 +30,9 @@ This is the default theme used by the library.
 ## invertedMonochrome
 [![monochromeInvert](https://raw.githubusercontent.com/vitaly-t/pg-monitor/master/.github/images/invertedMonochrome.png)](https://raw.githubusercontent.com/vitaly-t/pg-monitor/master/.github/images/invertedMonochrome.png)
 
+## invertedContrast
+[![monochromeInvert](https://raw.githubusercontent.com/vitaly-t/pg-monitor/master/.github/images/invertedContrast.png)](https://raw.githubusercontent.com/vitaly-t/pg-monitor/master/.github/images/invertedContrast.png)
+
 # Custom Themes
 
 In order to use a custom theme, simply call `setTheme`, passing it an object with all the color properties, exactly as they are defined in file [themes.js](https://github.com/vitaly-t/pg-monitor/blob/master/lib/themes.js)

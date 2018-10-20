@@ -64,4 +64,4 @@ monitor.setTheme(myTheme); // selecting your own theme;
 ```
 </details><br/>
 
-**P.S.** Library [cli-color](https://github.com/medikoo/cli-color) was chosen from all the alternatives as the only one with support for bright colors.
+**P.S.** Library [cli-color](https://github.com/medikoo/cli-color) was chosen from all the alternatives as the one best handling background colors.

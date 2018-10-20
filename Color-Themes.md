@@ -12,7 +12,9 @@ monitor.setTheme('bright');
 **NOTE:** Images below look much better, if you click on them.
 
 ## dimmed
+
 This is the default theme used by the library.
+
 [![dimmed](https://raw.githubusercontent.com/vitaly-t/pg-monitor/master/.github/images/dimmed.png)](https://raw.githubusercontent.com/vitaly-t/pg-monitor/master/.github/images/dimmed.png)
 
 ## bright

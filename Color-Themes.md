@@ -31,6 +31,9 @@ This is the default theme used by the library.
 [![monochromeInvert](https://raw.githubusercontent.com/vitaly-t/pg-monitor/master/.github/images/invertedMonochrome.png)](https://raw.githubusercontent.com/vitaly-t/pg-monitor/master/.github/images/invertedMonochrome.png)
 
 ## invertedContrast
+
+Unlike all other predefined themes, this one enforces white background.
+
 [![monochromeInvert](https://raw.githubusercontent.com/vitaly-t/pg-monitor/master/.github/images/invertedContrast.png)](https://raw.githubusercontent.com/vitaly-t/pg-monitor/master/.github/images/invertedContrast.png)
 
 # Custom Themes

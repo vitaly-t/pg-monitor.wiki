@@ -9,6 +9,7 @@ function forward(event: monitor.LogEvent, args: IArguments) {
     (monitor as any)[event].apply(monitor, [...args]);
 }
 
+// example of forwarding events manually:
 const options: IInitOptions = {
     connect() {
         forward('connect', arguments);

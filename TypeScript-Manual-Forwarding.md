@@ -18,6 +18,15 @@ const options: IInitOptions = {
     },
     query() {
         forward('query', arguments);
+    },
+    error() {
+        forward('error', arguments);
+    },
+    task() {
+        forward('task', arguments);
+    },
+    transact() {
+        forward('transact', arguments);
     }
 };
 ```

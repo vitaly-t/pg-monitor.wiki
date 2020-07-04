@@ -1,4 +1,4 @@
-If you want to forward events manually in TypeScript, the following approach makes it less error-prone, by making sure that you do not need to know all event parameters, in order to pass them correctly into the monitor:
+If you want to forward events manually, the following approach (in TypeScript) makes it less error-prone, by making sure that you do not need to know all event parameters, in order to pass them correctly into the monitor:
 
 ```ts
 import {IInitOptions} from 'pg-promise';

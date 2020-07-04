@@ -1,2 +1,2 @@
 * [Color Themes](Color-Themes).
-* [TypeScript Manual Forwarding](TypeScript-Manual-Forwarding)
+* [Safe Manual Forwarding](Safe-Manual-Forwarding)

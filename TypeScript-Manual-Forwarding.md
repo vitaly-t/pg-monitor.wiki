@@ -4,7 +4,7 @@ If you want to forward events manually in TypeScript, the following approach mak
 import {IInitOptions} from 'pg-promise';
 import * as monitor from 'pg-monitor';
 
-// helps forward all event parameters automatically:
+// helps forwarding all event parameters into the monitor automatically:
 function forward(event: monitor.LogEvent, args: IArguments) {
     (monitor as any)[event].apply(monitor, [...args]);
 }

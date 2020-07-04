@@ -1,4 +1,4 @@
-If you want to forward events manually in TypeScript, the following approach makes it less error-prone, by making sure that you do not need to know all event parameters, forwarding all of them automatically:
+If you want to forward events manually in TypeScript, the following approach makes it less error-prone, by making sure that you do not need to know all event parameters, forwarding them automatically:
 
 ```ts
 import {IInitOptions} from 'pg-promise';
